@@ -1,0 +1,9 @@
+{
+  "bridge_type": "cable-stayed",
+  "signs": [
+    "rust_stains",
+    "cracked_asphalt"
+  ],
+  "crossing": "vehicle",
+  "weather": "wind"
+}
